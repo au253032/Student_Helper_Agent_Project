@@ -205,7 +205,7 @@ Assistant: Study time estimate (default estimate of 2 hours per topic): 5 topic(
 
 ```text
 You: What is my name?
-Assistant: Your name is Ali.
+Assistant: Your name is Ateeq.
 ```
 
 ### Q5 — Structured study plan (`/plan`)
@@ -219,7 +219,7 @@ Any constraints or preferences? (optional): Focus on tools and memory
 
 STUDY PLAN
 ============================================================
-Student: Ali
+Student: Ateeq
 Subject: LangChain
 Duration: 5 day(s)
 Total hours: 10 hour(s)
@@ -237,7 +237,7 @@ Tips:
 
 JSON (structured output):
 {
-  "student_name": "Ali",
+  "student_name": "Ateeq",
   "subject": "LangChain",
   "total_hours": 10.0,
   "duration_days": 5,
