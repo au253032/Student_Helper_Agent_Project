@@ -1,0 +1,13 @@
+# Core dependencies for the Student Helper Agent
+# Pin to compatible LangChain 1.x / LangGraph 1.x ranges.
+langchain>=1.0.0,<2.0.0
+langchain-openai>=0.3.0,<2.0.0
+langgraph>=0.2.0,<2.0.0
+openai>=1.60.0,<3.0.0
+pydantic>=2.7.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+streamlit>=1.68.0,<2.0.0
+pytest>=8.0.0,<9.0.0
+fastapi>=0.128.0,<1.0.0
+uvicorn>=0.30.0,<1.0.0
+httpx>=0.27.0,<1.0.0
